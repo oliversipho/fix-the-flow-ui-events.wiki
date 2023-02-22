@@ -8,7 +8,7 @@ Ik heb als aller eerst uitgezocht welke event listeners er allemaal waren. Ik he
 
 ## Ontwerpen
 
-Voor mij was java script nog redelijk nieuw. Vandaar ben ik eerst uit gaan denken wat voor verschillende animaties ik wil. Hierbij heb ik 10 schetsen getekend voor de animaties. Daarna heb ik uitgekozen welke animatie er reageert op welke event listener.
+Voor mij was java script nog redelijk nieuw. Vandaar ben ik eerst uit gaan denken wat voor verschillende animaties ik wil. Hierbij heb ik 10 schetsen getekend voor de animaties. Daarna heb ik uitgekozen welke animatie er reageert op welke event listener. Voordat ik begon met schetsen had ik wel al bedacht dat ik verschillende manieren wil gebruiken om een interactie aan te roepen. Dit zijn "click", "dblclick" en "mouseover" geworden. Dit is ook opgenomen in de schetsen.
 
 ## Bouwen
 
