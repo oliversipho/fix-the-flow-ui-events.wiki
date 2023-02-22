@@ -59,5 +59,11 @@ Dit is de code voor de animatie "fading" in dit stukje CSS bepaal ik de eigensch
 
 
 
+## Testen
+
+Het testen is tijdens het proces al vaak gebeurt om te kijken of de code die ik steeds aan het toevoegen was ook de gewenste output had, ik heb een aantal klasgenoten ook laten spelen met de buttons om te kijken of zij de interacties opgang kregen zonder er van te voren uitleg te geven. Dit liep allemaal gesmeerd dus kon ik door naar de laatste stap in de cycle.
 
 
+## Integreren
+
+Ook deze stap verliep vlekkeloos na het pushen, en het aanpassen van de domeinnaam had ik een werkbare link waar mijn werk op te zien is. Het maakte het wel makkelijk dat deze opzetjes van de bestanden al gemaakt was, wat er voor zorgde dat het eigenlijk een invulopdracht was.
