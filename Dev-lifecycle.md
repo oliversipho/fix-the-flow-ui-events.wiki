@@ -18,6 +18,7 @@ Mijn interacties hebben vrijwel allemaal dezelfde bouw, deze heb ik kunnen overn
 
 ### Javascript
 
+```js
 // "Design Animation"
 // ==========
 
@@ -32,13 +33,15 @@ function fadingAnimationHandler () {
 
 // =========
 
+```
+
 
 In javascript selecteer je het gewilde component. Vervolgens kies je aan de hand van bijvoorbeeld een event listener wanneer er gereageerd wordt bij een interactie en welke funcite er dan in gang wordt gezet. In dit voorbeeld heb ik in de functie geschreven welk animatie er wordt afgespeeld in CSS. Hierbij heb ik gebruik gemaakt van .classList.toggle('fading'). Hier bij wordt het element vervaagd totdat deze niet meer zichtbaar is door erop te klikken, de fading-animatie wordt in CSS aangeroepen.
 
 Dit is de code voor de animatie "fading" in dit stukje CSS bepaal ik de eigenschrappen. Ook heb ik gebruik gemaakt van "key frames". Dit is als het waren de tijdlijn van de functie met de bijbehorende eigenschrappen.
 
 ### CSS
-
+```css
 /* The */
 /* --- */
 .fading {
@@ -57,7 +60,7 @@ Dit is de code voor de animatie "fading" in dit stukje CSS bepaal ik de eigensch
 
 /* --- */
 
-
+```
 
 ## Testen
 
