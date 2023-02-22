@@ -1,7 +1,4 @@
-
-![interactieschets](https://user-images.githubusercontent.com/103258773/220574948-fd543601-4eaa-4541-a1b0-8fc68b68079b.JPEG)
-
+<img width="1440" alt="Scherm­afbeelding 2023-02-22 om 10 15 28" src="https://user-images.githubusercontent.com/103258773/220575315-08266e0d-bab1-42ec-9f49-e01e12bfa844.png">
 
 
-
-![IMG_3372](https://user-images.githubusercontent.com/103258773/220574819-89dc473d-ae40-491b-9af7-02dae8cf746c.JPEG)
+<img width="1440" alt="Scherm­afbeelding 2023-02-22 om 10 16 25" src="https://user-images.githubusercontent.com/103258773/220575539-720336aa-6b95-4dd8-86ed-be809040504f.png">
