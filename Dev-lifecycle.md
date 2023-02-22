@@ -1,4 +1,4 @@
-## intro
+## Intro
 
 Het doel van het project was om 10 animatie toe te voegen aan de verschillende knoppen. In deze oefening experimenteerde ik met verschillende ui-events met mouse- en click-events. Waarmee de afhandeling doormiddel van javascript werd geregeld.
 
